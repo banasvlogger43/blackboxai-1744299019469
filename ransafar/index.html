@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>રણસફર ડીસા</title>
+<meta name="claude:search" content="A Gujarati tourism website and marketplace concept for the planned desert-themed zoo and night safari at Deesa, North Gujarat. Visitors browse hotels, restaurants, homestays, farm and heritage tours, and North Gujarat destinations, and send booking requests; local businesses can register. Illustrated desert-night hero with dunes, moon, giraffe and safari jeep in maroon, sand and saffron. Similar to a travel booking site or local tourism portal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta+Vaani:wght@500;700;800&family=Hind+Vadodara:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf3e2,#1a0a10);--card:light-dark(#fff,#2a1219);--ink:light-dark(#2a1015,#f7e9d2);--mute:light-dark(#6e5249,#cbb39b);
+--mar:#6b1426;--mar2:#4a0c1a;--sand:#f1d9a6;--saf:#f5a623;--line:light-dark(#ead7b4,#40202a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hind Vadodara","Noto Sans Gujarati",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Mukta Vaani","Hind Vadodara",sans-serif;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 .8em}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:66ch;font-size:17px}
+button,.btn{font:600 16px/1 "Hind Vadodara",sans-serif;min-height:44px;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;background:var(--saf);color:#2a1015;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+input,select,textarea{font:16px "Hind Vadodara",sans-serif;min-height:44px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--mar2);color:#fbecd0;padding-inline:max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px "Mukta Vaani",sans-serif;flex:none}
+.brand img{width:40px;height:40px;border-radius:50%}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+.links a:hover{background:#ffffff1a}
+
+/* hero */
+.hero{background:var(--mar);color:#fbecd0;position:relative;padding:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.hero p{color:#f3d8b3;font-size:18px}
+.hero svg{width:100%;height:auto;display:block;border-radius:22px}
+.tag{display:inline-block;background:#ffffff1f;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:14px}
+.search{background:#fff8ea;color:#2a1015;border-radius:18px;padding:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:10px;align-items:end;margin-top:22px}
+.search input,.search select{background:#fff;border-color:#e6cfa5;color:#2a1015}
+@media(max-width:960px){.hero .in{grid-template-columns:minmax(0,1fr)}.search{grid-template-columns:repeat(2,minmax(0,1fr))}.search button{grid-column:1/-1;justify-content:center}}
+
+/* facts */
+.facts{background:var(--mar2);color:#fbecd0}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:26px 0;background:#ffffff22;border-radius:16px;overflow:hidden}
+.nums div{background:var(--mar2);padding:20px}
+.nums b{display:block;font:800 clamp(30px,4vw,46px)/1 "Mukta Vaani",sans-serif;color:var(--saf)}
+.nums span{font-size:15px;color:#e9cfae}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#ffffff17;border-radius:999px;padding:6px 12px;font-size:14px}
+.src{font-size:14px;color:#d8b996}
+@media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+
+/* market */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:18px 0}
+.tabs button{flex:none;background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.tabs button[aria-pressed=true]{background:var(--mar);color:#fbecd0;border-color:var(--mar)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:auto}
+.card .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .m{color:var(--mute);font-size:14px}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:10px;padding-top:8px}
+.price{font:800 20px "Mukta Vaani",sans-serif}
+.price small{font:400 13px "Hind Vadodara";color:var(--mute)}
+.card button{padding:10px 16px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+
+/* places */
+.places{background:var(--sand);color:#2a1015}
+.places .lead{color:#5d443a}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:20px}
+.place{background:#fff8ea;border-radius:16px;padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start}
+.place svg{width:56px;height:56px}
+.place h3{margin:0 0 2px}
+.place p{font-size:15px;margin:0;color:#4d362e}
+.km{font-size:13px;color:#6b1426;font-weight:600}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.filter button{background:#fff8ea;color:#2a1015;border:1.5px solid #dcbf8a}
+.filter button[aria-pressed=true]{background:#6b1426;color:#fbecd0;border-color:#6b1426}
+
+/* business */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.step .when{font:800 15px "Mukta Vaani";color:var(--mar);background:light-dark(#fbe3b0,#4a2a10);color:light-dark(#6b1426,#f5c36b);display:inline-block;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+.step ul{margin:0;padding-left:20px}
+.step li{margin-bottom:6px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* join + app */
+.join{background:var(--mar);color:#fbecd0}
+.join .lead{color:#f0d3ae}
+form.f{background:#fff8ea;color:#2a1015;border-radius:18px;padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+form.f input,form.f select,form.f textarea{background:#fff;border-color:#e6cfa5;color:#2a1015}
+form.f .full{grid-column:1/-1}
+.ok{background:#e9f6e5;color:#1d4d1a;border-radius:12px;padding:12px;font-weight:600}.bad{background:#fde8e4;color:#7a1a0c}
+.phone{width:min(280px,100%);margin:0 auto;background:#1b0b10;border-radius:38px;padding:12px;box-shadow:0 24px 60px #0006}
+.screen{background:#fbf3e2;color:#2a1015;border-radius:28px;overflow:hidden;font-size:14px}
+.screen .top{background:var(--mar);color:#fbecd0;padding:18px 16px 14px}
+.screen .top b{font:800 18px "Mukta Vaani"}
+.screen .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
+.screen .tiles div{background:#fff;border-radius:12px;padding:10px 4px;text-align:center;font-size:12px;font-weight:600}
+.screen .tiles i{display:block;width:26px;height:26px;margin:0 auto 4px;border-radius:8px;background:var(--saf)}
+.screen .tk{margin:0 12px 14px;background:#fff;border-radius:14px;padding:12px;border-left:6px solid var(--saf)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.feat div{background:#ffffff14;border-radius:14px;padding:14px}
+@media(max-width:860px){form.f,.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* dialog */
+.list{display:grid;gap:10px}.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.item small{color:var(--mute);display:block}.item button{padding:8px 14px;min-height:40px}
+dialog{border:0;border-radius:20px;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#1a0a10aa}
+dialog form{padding:22px;display:grid;gap:12px}
+footer{background:#1a0a10;color:#d8bfa0;font-size:15px}
+footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer a{color:#f5c36b}
+@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+.tw{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+</style>
+</head>
+<body>
+
+<nav aria-label="મુખ્ય">
+ <div class="in">
+  <a class="brand" href="#top"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f5a623"/><circle cx="26" cy="14" r="6" fill="#fff4d6"/><path d="M0 28 q10 -8 20 -2 t20 -2 v16 h-40z" fill="#6b1426"/></svg><span>રણસફર<small style="display:block;font:500 12px 'Hind Vadodara';color:#f3d8b3">રણની રાત, ઉત્તર ગુજરાતની મહેમાનગતિ</small></span></a>
+  <div class="links">
+   <a href="#safari">ઝૂ અને સફારી</a>
+   <a href="#market">બુકિંગ</a>
+   <a href="#places">ફરવાનાં સ્થળો</a>
+   <a href="#business">નવા બિઝનેસ</a>
+   <a href="#join">વેપારી જોડાઓ</a>
+   <a href="#app">એપ</a>
+   <a href="#admin">એડમિન</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="in">
+  <div>
+   <span class="tag">ઉત્તર ગુજરાતનો ટુરિઝમ ગેટવે</span>
+   <h1>ડીસાની ડેઝર્ટ નાઈટ સફારી, રહેવું, જમવું અને ફરવું, બધું એક જ જગ્યાએ</h1>
+   <p>જૂના ડીસામાં બનનાર એશિયાની પ્રથમ ડેઝર્ટ થીમ નાઈટ સફારી જોવા આવો. અહીં હોટલ, હોમસ્ટે, રેસ્ટોરન્ટ, ખેતર પ્રવાસ અને ગાઈડ સીધા સ્થાનિક લોકો પાસેથી બુક કરો.</p>
+   <form class="search" id="q">
+    <div><label for="qcat">શું જોઈએ?</label>
+     <select id="qcat"><option value="all">બધું</option><option value="hotel">હોટલ</option><option value="home">હોમસ્ટે</option><option value="food">રેસ્ટોરન્ટ</option><option value="tour">ખેતર / હેરિટેજ ટૂર</option><option value="ride">ગાઈડ / ટેક્સી</option></select></div>
+    <div><label for="qin">આગમન</label><input id="qin" type="date"></div>
+    <div><label for="qout">વિદાય</label><input id="qout" type="date"></div>
+    <div><label for="qg">મહેમાન</label><select id="qg"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+    <button type="submit">શોધો</button>
+   </form>
+  </div>
+  <svg viewBox="0 0 640 460" role="img" aria-label="રાત્રે રણમાં ઢૂવા, ચંદ્ર, જિરાફ, ઊંટ અને સફારી જીપ">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b0a1c"/><stop offset=".7" stop-color="#7a1e33"/><stop offset="1" stop-color="#c2553a"/></linearGradient>
+    <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8643a"/><stop offset="1" stop-color="#8a3e27"/></linearGradient>
+    <linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7a865"/><stop offset="1" stop-color="#c47a42"/></linearGradient>
+    <linearGradient id="d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c98a"/><stop offset="1" stop-color="#dba264"/></linearGradient>
+    <radialGradient id="mg"><stop offset="0" stop-color="#fff4d6" stop-opacity=".55"/><stop offset="1" stop-color="#fff4d6" stop-opacity="0"/></radialGradient>
+    <clipPath id="cl"><rect width="640" height="460" rx="22"/></clipPath>
+   </defs>
+   <g clip-path="url(#cl)">
+    <rect width="640" height="460" fill="url(#sky)"/>
+    <g fill="#fff3d2">
+     <circle class="tw" cx="60" cy="50" r="2"/><circle cx="130" cy="90" r="1.5"/><circle class="tw" cx="210" cy="40" r="2"/><circle cx="300" cy="70" r="1.4"/><circle class="tw" cx="360" cy="30" r="1.8"/><circle cx="560" cy="150" r="1.5"/><circle cx="600" cy="60" r="2"/><circle class="tw" cx="40" cy="160" r="1.5"/><circle cx="250" cy="130" r="1.3"/><circle cx="420" cy="110" r="1.6"/>
+    </g>
+    <circle cx="480" cy="100" r="90" fill="url(#mg)"/>
+    <circle cx="480" cy="100" r="44" fill="#fff1cf"/>
+    <circle cx="466" cy="92" r="7" fill="#f1dfb2"/><circle cx="494" cy="112" r="5" fill="#f1dfb2"/>
+    <!-- far dune + acacia -->
+    <path d="M0 300 C120 250 220 270 320 290 S520 250 640 275 V460 H0Z" fill="url(#d1)"/>
+    <g fill="#3a0d16">
+     <rect x="96" y="236" width="5" height="40"/>
+     <ellipse cx="98" cy="234" rx="38" ry="9"/><ellipse cx="88" cy="228" rx="20" ry="6"/>
+     <rect x="560" y="226" width="4" height="40"/><ellipse cx="562" cy="224" rx="30" ry="8"/>
+    </g>
+    <!-- giraffe -->
+    <g fill="#4a1220">
+     <path d="M380 288 l6 -58 q2 -10 -4 -14 l-14 -50 q-2 -8 6 -10 l10 -2 q6 0 6 6 l-2 8 18 58 q30 4 44 22 l2 40 h-8 l-4 -34 -12 4 -2 30 h-8 l-2 -32 q-20 -2 -28 -6 l-2 38 h-8z"/>
+     <path d="M370 166 l-6 -10 4 -2 6 8z"/>
+    </g>
+    <!-- camel -->
+    <g fill="#3a0d16">
+     <path d="M110 318 q-6 -30 10 -40 q14 -16 26 0 q10 -14 22 0 q10 12 10 24 l14 -20 q6 -14 16 -12 l6 6 -10 4 -16 34 q-2 6 -8 8 l0 32 h-6 l-2 -30 -30 0 -2 30 h-6 l-2 -32 q-10 -2 -14 -4 l-4 30 h-6z"/>
+    </g>
+    <!-- mid dune -->
+    <path d="M0 350 C140 310 260 330 360 350 S560 320 640 340 V460 H0Z" fill="url(#d2)"/>
+    <!-- jeep -->
+    <g transform="translate(300 318)">
+     <ellipse cx="80" cy="74" rx="96" ry="8" fill="#7a3a22" opacity=".5"/>
+     <path d="M0 40 h150 q12 0 14 12 v12 h-170 v-18 q0 -6 6 -6z" fill="#f5a623"/>
+     <path d="M0 52 h164 v12 h-170z" fill="#c9821a"/>
+     <path d="M20 40 l14 -30 h70 l14 30z" fill="none" stroke="#2a1015" stroke-width="5"/>
+     <rect x="40" y="16" width="30" height="20" fill="#ffe6a8" opacity=".85"/>
+     <rect x="76" y="16" width="30" height="20" fill="#ffe6a8" opacity=".85"/>
+     <circle cx="34" cy="66" r="14" fill="#2a1015"/><circle cx="34" cy="66" r="6" fill="#8a7a70"/>
+     <circle cx="126" cy="66" r="14" fill="#2a1015"/><circle cx="126" cy="66" r="6" fill="#8a7a70"/>
+     <path d="M164 46 l70 -10 v26 l-70 0z" fill="#fff1cf" opacity=".35"/>
+     <rect x="158" y="44" width="8" height="8" rx="2" fill="#fff6d8"/>
+    </g>
+    <!-- near dune -->
+    <path d="M0 410 C160 380 300 400 420 420 S580 395 640 405 V460 H0Z" fill="url(#d3)"/>
+    <text x="24" y="440" fill="#6b1426" font-family="Mukta Vaani, sans-serif" font-weight="800" font-size="22">જૂના ડીસા, બનાસ નદી કિનારે</text>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<section class="band facts" id="safari">
+ <div class="in">
+  <h2>એશિયાની પ્રથમ ડેઝર્ટ થીમ નાઈટ સફારી ડીસામાં બનશે</h2>
+  <p class="lead" style="color:#e9cfae">ઓગસ્ટ 2026માં સેન્ટ્રલ ઝૂ ઓથોરિટી (CZA) એ જૂના ડીસા ખાતે ડેઝર્ટ ઝૂલોજિકલ પાર્ક અને નાઈટ સફારીને મંજૂરી આપી છે. ગુજરાત વન વિભાગ આ પ્રોજેક્ટ બનાવશે.</p>
+  <div class="nums">
+   <div><b>103</b><span>હેક્ટર સરકારી જમીન</span></div>
+   <div><b>₹542 કરોડ</b><span>અંદાજિત ખર્ચ (₹542.14 કરોડ)</span></div>
+   <div><b>2,700</b><span>આશરે પ્રાણી અને પક્ષી</span></div>
+   <div><b>83</b><span>આશરે જાતિઓ</span></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3>શું શું હશે?</h3>
+    <div class="chips">
+     <span>દિવસનું ઝૂ</span><span>5 નાઈટ સફારી એન્ક્લોઝર</span><span>ડ્રાઈવ થ્રૂ સફારી</span><span>એવિયરી (પક્ષીઘર)</span><span>રેપ્ટાઈલ હાઉસ</span><span>બટરફ્લાય પાર્ક</span><span>એક્વેરિયમ</span><span>રેઈનફોરેસ્ટ બાયોમ</span><span>ઈન્ટરપ્રિટેશન સેન્ટર</span><span>ફૂડ કોર્ટ</span><span>સુવેનિયર શોપ</span><span>ગોલ્ફ કાર્ટ</span>
+    </div>
+    <p style="margin-top:14px">સોલાર ઊર્જા, વરસાદી પાણીનો સંગ્રહ અને સ્થાનિક વૃક્ષો સાથે ગ્રીન પ્રોજેક્ટ. રેતીના ઢૂવા, બનાસ નદી અને રોડ રેલ કનેક્ટિવિટીના કારણે આ જગ્યા પસંદ થઈ છે.</p>
+   </div>
+   <div>
+    <h3>કયાં પ્રાણીઓ જોવા મળશે?</h3>
+    <p><b style="color:var(--saf)">ભારતીય:</b> એશિયાઈ સિંહ, દીપડો, ઘુડખર, ચિંકારા, કાળિયાર, રીંછ, ઝરખ, વરુ, શિયાળ, રણ લોંકડી, કેરેકલ, શાહુડી</p>
+    <p><b style="color:var(--saf)">આફ્રિકન:</b> જિરાફ, ઝીબ્રા, ગેંડો, ચિમ્પાન્ઝી, ચિત્તા, આફ્રિકન સિંહ, મીરકેટ, શાહમૃગ, ઓરિક્સ</p>
+    <p><b style="color:var(--saf)">ઓસ્ટ્રેલિયન:</b> કાંગારૂ, ઈમુ, વોલાબી</p>
+    <p class="src">ખુલવાની તારીખ હજુ જાહેર થઈ નથી. સ્રોત: <a href="https://deshgujarat.com/2026/08/12/asias-first-desert-themed-night-safari-zoological-park-in-deesa-gets-cza-approval/">DeshGujarat, 12 ઓગસ્ટ 2026</a>, <a href="https://swarajyamag.com/news-brief/central-zoo-authority-clears-rs-542-crore-desert-zoo-night-safari-in-banaskantha">Swarajya</a></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="market">
+ <div class="in">
+  <h2>સ્થાનિક લોકો પાસેથી સીધું બુક કરો</h2>
+  <p class="lead">હોટલથી લઈને ઘરગથ્થુ મહેમાનગતિ, દેશી થાળીથી ખેતરની સવારી સુધી. દરેક વેપારી ડીસા અને આસપાસના ગામના છે.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="કેટેગરી"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">આ લિસ્ટિંગ નમૂના માટે છે. વેપારીઓ જોડાય પછી સાચાં નામ, ભાવ અને ફોટા આવશે.</p>
+ </div>
+</section>
+
+<section class="band places" id="places">
+ <div class="in">
+  <h2>ઉત્તર ગુજરાત પહેલા, પછી આખું ગુજરાત</h2>
+  <p class="lead">સફારી જોયા પછી આસપાસ ફરવાનાં ડેમ, જંગલ, મંદિર અને સરહદનાં સ્થળો. અંતર ડીસાથી રોડ માર્ગે આશરે છે.</p>
+  <div class="filter" id="pf" role="group" aria-label="વિસ્તાર">
+   <button type="button" data-r="north" aria-pressed="true">ઉત્તર ગુજરાત</button>
+   <button type="button" data-r="all" aria-pressed="false">આખું ગુજરાત</button>
+  </div>
+  <div class="pgrid" id="pgrid"></div>
+ </div>
+</section>
+
+<section class="band" id="business">
+ <div class="in">
+  <h2>સફારી આવશે એટલે ડીસામાં નવા બિઝનેસ ખૂલશે</h2>
+  <p class="lead">ટુરિઝમ ધીમે ધીમે વધે છે. કયા તબક્કે કયો ધંધો શરૂ કરવો યોગ્ય રહેશે તેનો અંદાજિત રોડમેપ.</p>
+  <div class="steps">
+   <div class="step"><span class="when">હમણાં: બાંધકામ દરમિયાન</span><h3>તૈયારીનો સમય</h3>
+    <ul><li>મજૂરો અને એન્જિનિયરો માટે ટિફિન, મેસ અને રૂમ ભાડે</li><li>બાંધકામ સામગ્રી, ટ્રાન્સપોર્ટ</li><li>હોટલ અને હોમસ્ટે માટે ઘર તૈયાર કરવું</li><li>ગાઈડ, ડ્રાઈવર અને હોસ્પિટાલિટી ટ્રેનિંગ</li></ul></div>
+   <div class="step"><span class="when">ખુલવાના 6 થી 12 મહિના પહેલાં</span><h3>મહેમાનો માટે તૈયાર</h3>
+    <ul><li>બજેટ હોટલ, ગેસ્ટ હાઉસ, હોમસ્ટે</li><li>ટ્રાવેલ એજન્સી અને ટૂર પેકેજ</li><li>ઓનલાઈન લિસ્ટિંગ અને રિવ્યૂ</li><li>ઈ રિક્ષા, ટેક્સી, બસ સ્ટેન્ડથી શટલ</li></ul></div>
+   <div class="step"><span class="when">સફારી ખુલ્યા પછી</span><h3>રાત્રિ ટુરિઝમ</h3>
+    <ul><li>નાઈટ ફૂડ સ્ટ્રીટ અને ઢાબા</li><li>બનાસકાંઠાની હસ્તકળા, સુવેનિયર</li><li>ખેતર પ્રવાસ: બટાટા, દાડમ, પશુપાલન</li><li>ડેઝર્ટ કેમ્પ, ઊંટ સવારી, ફોટોગ્રાફી</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band join" id="join">
+ <div class="in two">
+  <div>
+   <h2>તમારો બિઝનેસ ઉમેરો, મફતમાં</h2>
+   <p class="lead">હોટલ, રેસ્ટોરન્ટ, હોમસ્ટે, ખેતર ટૂર, ગાઈડ, ટેક્સી કે હસ્તકળા. ફોર્મ ભરો, અમે તમારું પેજ બનાવીને પ્રવાસીઓ સુધી પહોંચાડીશું.</p>
+   <div class="feat">
+    <div><h3>બુકિંગ સીધું તમને</h3>ગ્રાહકની વિનંતી સીધી તમારા ડેશબોર્ડ અને ફોન પર.</div>
+    <div><h3>ગુજરાતી અને અંગ્રેજી</h3>બહારના પ્રવાસીઓ પણ સમજી શકે.</div>
+    <div><h3>ડીસા દર્શન રીલ્સ</h3>પસંદગીના વેપારીઓ અમારા પેજ પર ફીચર થશે.</div>
+    <div><h3>કોઈ કમિશન નહીં</h3>શરૂઆતના સમયમાં લિસ્ટિંગ બિલકુલ મફત.</div>
+   </div>
+  </div>
+  <form class="f" id="vf">
+   <div class="full"><label for="vn">બિઝનેસનું નામ</label><input id="vn" required></div>
+   <div><label for="vt">પ્રકાર</label><select id="vt"><option>હોટલ</option><option>હોમસ્ટે</option><option>રેસ્ટોરન્ટ</option><option>ખેતર / હેરિટેજ ટૂર</option><option>ગાઈડ / ટેક્સી</option><option>હસ્તકળા / દુકાન</option></select></div>
+   <div><label for="vv">ગામ / વિસ્તાર</label><input id="vv" placeholder="ઉદા. જૂના ડીસા"></div>
+   <div><label for="vp">મોબાઈલ નંબર</label><input id="vp" type="tel" inputmode="numeric" required></div>
+   <div><label for="vr">શરૂઆતનો ભાવ (₹)</label><input id="vr" type="number" min="0"></div>
+   <div class="full"><label for="vd">ટૂંકું વર્ણન</label><textarea id="vd" rows="3"></textarea></div>
+   <div class="full"><button type="submit">નોંધણી કરો</button></div>
+   <div class="full" id="vok" hidden></div>
+  </form>
+ </div>
+</section>
+
+<section class="band" id="app">
+ <div class="in two" style="align-items:center">
+  <div class="phone" aria-label="મોબાઈલ એપનો નમૂનો">
+   <div class="screen">
+    <div class="top"><b>ડીસા દર્શન</b><br>નમસ્તે, આજે ક્યાં ફરશો?</div>
+    <div class="tiles"><div><i></i>સફારી ટિકિટ</div><div><i style="background:#6b1426"></i>હોટલ</div><div><i style="background:#c47a42"></i>જમવું</div><div><i style="background:#c47a42"></i>ટેક્સી</div><div><i></i>ખેતર ટૂર</div><div><i style="background:#6b1426"></i>નકશો</div></div>
+    <div class="tk"><b>આજની નાઈટ સફારી</b><br>સાંજે 7:00 | 2 મહેમાન<br><span style="color:#6b1426">QR ટિકિટ ખોલો</span></div>
+    <div class="tk" style="border-left-color:#6b1426"><b>રણ ઉત્સવ થાળી</b><br>સફારી ગેટથી 1 કિમી</div>
+   </div>
+  </div>
+  <div>
+   <h2>પછીનું પગલું: મોબાઈલ એપ</h2>
+   <p class="lead">આ જ વેબસાઇટ ફોનમાં એપની જેમ ઇન્સ્ટોલ થઈ શકે (PWA), એટલે Play Store ખર્ચ વગર શરૂઆત થાય.</p>
+   <ul>
+    <li>સફારી ટિકિટ અને સમયની માહિતી (સરકાર બુકિંગ ખોલે ત્યારે લિંક)</li>
+    <li>નજીકના હોટલ, રેસ્ટોરન્ટ અને ટેક્સી નકશા પર</li>
+    <li>ગુજરાતી, હિન્દી અને અંગ્રેજી ભાષા</li>
+    <li>વેપારી માટે બુકિંગ ડેશબોર્ડ</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="admin">
+ <div class="in">
+  <h2>એડમિન ડેશબોર્ડ</h2>
+  <p class="lead">આવેલી બુકિંગ વિનંતીઓ અને નવા વેપારીઓની નોંધણી. "મંજૂર" કરતાં વેપારી ઉપરના બુકિંગ લિસ્ટમાં દેખાશે.</p>
+  <p id="dbs" class="note"></p>
+  <div class="two">
+   <div><h3>બુકિંગ વિનંતીઓ</h3><div id="breq" class="list"></div></div>
+   <div><h3>વેપારી નોંધણી</h3><div id="vreq" class="list"></div></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="in">
+  <div><p style="display:flex;align-items:center;gap:10px;font:800 22px 'Mukta Vaani';color:#fbecd0;margin-bottom:6px"><img src="data:image/png;base64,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" alt="ડીસા દર્શન લોગો" width="48" height="48" style="border-radius:50%">રણસફર, ડીસા દર્શન તરફથી</p>
+   <p>ડીસા, બનાસકાંઠાનું ટુરિઝમ પ્લેટફોર્મ. ઝૂ અને સફારીની માહિતી સમાચાર અહેવાલ પરથી છે; ટિકિટ અને સમય સત્તાવાર જાહેરાત પછી ઉમેરાશે.</p></div>
+  <div><p><b style="color:#fbecd0">વિભાગ</b></p><p><a href="#safari">ઝૂ અને સફારી</a><br><a href="#market">બુકિંગ</a><br><a href="#places">સ્થળો</a><br><a href="#join">વેપારી જોડાઓ</a></p></div>
+  <div><p><b style="color:#fbecd0">અમારાં પેજ</b></p><p>ડીસા દર્શન<br>પાલનપુર દર્શન<br>ધાનેરા દર્શન</p></div>
+ </div>
+</footer>
+
+<dialog id="dlg">
+ <form id="bf" method="dialog">
+  <h3 id="bt">બુકિંગ</h3>
+  <p class="m" id="bm" style="margin:0;color:var(--mute)"></p>
+  <div><label for="bn">તમારું નામ</label><input id="bn" required></div>
+  <div><label for="bp">મોબાઈલ</label><input id="bp" type="tel" inputmode="numeric" required></div>
+  <div><label for="bd">તારીખ</label><input id="bd" type="date" required></div>
+  <div id="bok" hidden></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="submit" id="bs">વિનંતી મોકલો</button><button type="button" class="ghost" id="bx">બંધ કરો</button></div>
+ </form>
+</dialog>
+
+<script>
+{
+const C={hotel:'હોટલ',home:'હોમસ્ટે',food:'રેસ્ટોરન્ટ',tour:'ખેતર / હેરિટેજ ટૂર',ride:'ગાઈડ / ટેક્સી'};
+const L=[
+ {c:'hotel',n:'બનાસ રિવર વ્યૂ હોટલ',a:'જૂના ડીસા, સફારી રોડ',p:1800,u:'રાત',r:'4.5',k:'AC રૂમ, પાર્કિંગ, નાસ્તો'},
+ {c:'hotel',n:'ડેઝર્ટ ગેટ ઈન',a:'ડીસા હાઈવે',p:1200,u:'રાત',r:'4.2',k:'બજેટ રૂમ, ફેમિલી સ્યુટ'},
+ {c:'hotel',n:'સફારી રિસોર્ટ અને કેમ્પ',a:'ઢૂવા વિસ્તાર',p:3500,u:'રાત',r:'4.7',k:'ટેન્ટ, બોનફાયર, લોક સંગીત'},
+ {c:'home',n:'પટેલ પરિવાર હોમસ્ટે',a:'ભીલડી રોડ પાસેનું ગામ',p:900,u:'રાત',r:'4.8',k:'ઘરનું જમવાનું, ગાયનું દૂધ, ખાટલા'},
+ {c:'home',n:'રબારી વાસ મહેમાનગતિ',a:'ડીસા નજીક ગામ',p:800,u:'રાત',r:'4.6',k:'ભરતકામ જોવા મળે, પરંપરાગત ભોજન'},
+ {c:'food',n:'બનાસ થાળી ઘર',a:'ડીસા બજાર',p:220,u:'થાળી',r:'4.4',k:'બાજરીનો રોટલો, રીંગણનો ઓળો, છાશ'},
+ {c:'food',n:'નાઈટ સફારી ફૂડ પ્લાઝા',a:'સફારી ગેટ પાસે',p:150,u:'વ્યક્તિ',r:'4.1',k:'નાસ્તો, ચા, પરિવાર માટે'},
+ {c:'food',n:'ખેતર ઢાબા',a:'પાલનપુર રોડ',p:180,u:'વ્યક્તિ',r:'4.3',k:'ખુલ્લી જગ્યા, ખાટલા, ચૂલાની રસોઈ'},
+ {c:'tour',n:'બટાટા ખેતર સવાર',a:'ડીસા તાલુકો',p:350,u:'વ્યક્તિ',r:'4.7',k:'ખેતી જુઓ, ટ્રેક્ટર સવારી, ખેડૂત સાથે નાસ્તો'},
+ {c:'tour',n:'ઐતિહાસિક ડીસા વોક',a:'જૂના ડીસા',p:250,u:'વ્યક્તિ',r:'4.5',k:'જૂનાં મંદિરો, બજાર, વાર્તાઓ'},
+ {c:'tour',n:'બનાસ ડેરી અને ગામ ટૂર',a:'પાલનપુર બાજુ',p:400,u:'વ્યક્તિ',r:'4.6',k:'પશુપાલન, દૂધ મંડળી, ગામ જીવન'},
+ {c:'ride',n:'સફારી શટલ ટેક્સી',a:'ડીસા બસ સ્ટેન્ડ અને રેલવે સ્ટેશન',p:12,u:'કિમી',r:'4.4',k:'AC કાર, 4 અને 7 સીટ'},
+ {c:'ride',n:'ઉત્તર ગુજરાત ગાઈડ',a:'ગુજરાતી, હિન્દી, અંગ્રેજી',p:1500,u:'દિવસ',r:'4.9',k:'અંબાજી, બાલારામ, દાંતીવાડા પ્રવાસ'}
+];
+const col={hotel:['#6b1426','#f5a623'],home:['#c47a42','#fff1cf'],food:['#8a3e27','#f5a623'],tour:['#5a6b1e','#f1d9a6'],ride:['#2a1015','#f5a623']};
+const art={
+ hotel:'<rect x="70" y="30" width="80" height="70" fill="B"/><g fill="A">'+[0,1,2].map(r=>[0,1,2].map(c=>`<rect x="${80+c*24}" y="${40+r*18}" width="12" height="10"/>`).join('')).join('')+'</g><rect x="100" y="84" width="20" height="16" fill="A"/>',
+ home:'<path d="M60 60 L110 25 L160 60Z" fill="B"/><rect x="70" y="58" width="80" height="42" fill="B" opacity=".85"/><rect x="100" y="72" width="20" height="28" fill="A"/><circle cx="180" cy="40" r="12" fill="B" opacity=".6"/>',
+ food:'<ellipse cx="110" cy="78" rx="60" ry="16" fill="B"/><ellipse cx="110" cy="74" rx="48" ry="11" fill="A"/><circle cx="90" cy="72" r="8" fill="B"/><circle cx="114" cy="70" r="8" fill="B" opacity=".7"/><circle cx="134" cy="74" r="7" fill="B"/>',
+ tour:'<path d="M0 90 Q110 60 220 90 V120 H0Z" fill="B" opacity=".6"/>'+[0,1,2,3,4,5].map(i=>`<path d="M${20+i*34} 100 q8 -26 16 0" fill="none" stroke="B" stroke-width="4"/>`).join('')+'<circle cx="170" cy="32" r="14" fill="B"/>',
+ ride:'<path d="M50 80 h120 q10 0 10 10 v6 h-140 v-10z" fill="B"/><path d="M70 80 l12 -22 h56 l12 22z" fill="B" opacity=".75"/><circle cx="78" cy="98" r="10" fill="A" stroke="B" stroke-width="4"/><circle cx="152" cy="98" r="10" fill="A" stroke="B" stroke-width="4"/>'
+};
+const pic=c=>`<svg viewBox="0 0 220 120" aria-hidden="true"><rect width="220" height="120" fill="${col[c][0]}"/>${art[c].replaceAll('"A"','"'+col[c][0]+'"').replaceAll('"B"','"'+col[c][1]+'"')}</svg>`;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const rs=n=>'₹'+(Number(n)||0).toLocaleString('en-IN');
+let cat='all',items=L.map((x,i)=>({...x,id:'s'+i})),db=null;
+function draw(){
+ $('#tabs').innerHTML=[['all','બધું'],...Object.entries(C)].map(([k,v])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${v}</button>`).join('');
+ const v=items.filter(x=>cat==='all'||x.c===cat);
+ $('#grid').innerHTML=v.length?v.map(x=>`<article class="card">${pic(C[x.c]?x.c:'hotel')}<div class="b"><span class="m">${esc(C[x.c])} · ★ ${esc(x.r||'નવું')}</span><h3 style="margin:0">${esc(x.n)}</h3><span class="m">${esc(x.a)}</span><span style="font-size:15px">${esc(x.k)}</span><div class="row"><span class="price">${rs(x.p)} <small>/ ${esc(x.u)}</small></span><button type="button" data-id="${esc(x.id)}">બુક કરો</button></div></div></article>`).join(''):'<p>આ કેટેગરીમાં હજુ કોઈ વેપારી નથી.</p>';
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;draw()}});
+$('#q').addEventListener('submit',e=>{e.preventDefault();cat=$('#qcat').value;draw();$('#bd').value=$('#qin').value;$('#market').scrollIntoView()});
+const dlg=$('#dlg');let cur=null;
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;cur=items.find(x=>x.id===b.dataset.id);if(!cur)return;$('#bt').textContent=cur.n;$('#bm').textContent=`${C[cur.c]||''} · ${cur.a||''} · ${rs(cur.p)} / ${cur.u||''}`;$('#bok').hidden=true;$('#bs').hidden=false;if(!$('#bd').value)$('#bd').value=$('#qin').value;dlg.showModal?dlg.showModal():dlg.setAttribute('open','')});
+$('#bx').addEventListener('click',()=>dlg.close());
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const say=(el,t,ok=true)=>{el.className=ok?'ok':'ok bad';el.textContent=t;el.hidden=false};
+$('#bf').addEventListener('submit',async e=>{e.preventDefault();const o=$('#bok');
+ const r={listing:cur.id,listingName:cur.n,name:$('#bn').value.trim(),phone:$('#bp').value.trim(),date:$('#bd').value,guests:$('#qg').value,status:'નવી',at:Date.now()};
+ if(!db){say(o,'ડેટાબેઝ હજુ જોડાયો નથી, થોડી વારમાં ફરી પ્રયત્ન કરો.',false);return}
+ try{await db.doc('bookings/'+uid()).set(r);say(o,`આભાર ${r.name}! તમારી વિનંતી "${r.listingName}" ને મળી ગઈ છે. વેપારી તમને ફોન કરશે.`);$('#bs').hidden=true}
+ catch(err){say(o,'સેવ ન થયું: આ ડેમો લિંક પર લખવાની પરવાનગી નથી.',false)}});
+$('#vf').addEventListener('submit',async e=>{e.preventDefault();const o=$('#vok');
+ const r={n:$('#vn').value.trim(),t:$('#vt').value,a:$('#vv').value.trim(),phone:$('#vp').value.trim(),p:Number($('#vr').value)||0,k:$('#vd').value.trim(),status:'pending',at:Date.now()};
+ if(!db){say(o,'ડેટાબેઝ હજુ જોડાયો નથી, થોડી વારમાં ફરી પ્રયત્ન કરો.',false);return}
+ try{await db.doc('vendors/'+uid()).set(r);say(o,`"${r.n}" ની નોંધણી મળી ગઈ. મંજૂરી પછી લિસ્ટમાં દેખાશે.`);e.target.reset()}
+ catch(err){say(o,'સેવ ન થયું: આ ડેમો લિંક પર લખવાની પરવાનગી નથી.',false)}});
+const TMAP={'હોટલ':'hotel','હોમસ્ટે':'home','રેસ્ટોરન્ટ':'food','ખેતર / હેરિટેજ ટૂર':'tour','ગાઈડ / ટેક્સી':'ride','હસ્તકળા / દુકાન':'tour'};
+const U={'hotel':'રાત','home':'રાત','food':'વ્યક્તિ','tour':'વ્યક્તિ','ride':'દિવસ'};
+function admin(bk,vd){
+ $('#breq').innerHTML=bk.length?bk.sort((a,b)=>b.at-a.at).map(x=>`<div class="item"><div><b>${esc(x.name)}</b> · ${esc(x.phone)}<small>${esc(x.listingName)} · ${esc(x.date)} · ${esc(x.guests)} મહેમાન</small></div><span class="m">${esc(x.status)}</span></div>`).join(''):'<p class="note">હજુ કોઈ બુકિંગ નથી.</p>';
+ const pv=vd.filter(x=>x.status==='pending');
+ $('#vreq').innerHTML=pv.length?pv.map(x=>`<div class="item"><div><b>${esc(x.n)}</b> · ${esc(x.t)}<small>${esc(x.a)} · ${esc(x.phone)} · ${rs(x.p)}</small></div><button type="button" data-v="${esc(x.id)}">મંજૂર</button></div>`).join(''):'<p class="note">કોઈ નોંધણી બાકી નથી.</p>';
+}
+let vdocs=[];
+$('#vreq').addEventListener('click',async e=>{const b=e.target.closest('button[data-v]');if(!b||!db)return;const x=vdocs.find(v=>v.id===b.dataset.v);if(!x)return;b.disabled=true;
+ const c=TMAP[x.t]||'tour';
+ try{await db.doc('listings/'+x.id).set({c,n:x.n,a:x.a,p:x.p,u:U[c],r:'',k:x.k,phone:x.phone,at:Date.now()});await db.doc('vendors/'+x.id).update({status:'approved'})}
+ catch(err){b.disabled=false;$('#dbs').textContent='મંજૂરી માટે એડમિન પરવાનગી જોઈએ.'}});
+async function connect(){
+ const st=$('#dbs');st.textContent='ડેટાબેઝ જોડાઈ રહ્યો છે...';
+ const t=setTimeout(()=>{if(!db)st.textContent='ડેટાબેઝ જોડાયો નથી. નમૂનાનું લિસ્ટ દેખાય છે.'},10000);
+ try{db=window.claude?.use?await window.claude.use('db'):null}catch(e){db=null}
+ if(!db){clearTimeout(t);st.textContent='ડેટાબેઝ મળ્યો નથી (ઓફલાઈન ડેમો). નમૂનાનું લિસ્ટ દેખાય છે.';admin([],[]);return}
+ let bk=[];
+ db.collection('listings').onSnapshot(q=>{clearTimeout(t);st.textContent='ડેટાબેઝ જોડાયેલો છે.';if(q.docs.length||!q.metadata?.fromCache){items=q.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(a.o??99)-(b.o??99));draw()}},()=>{st.textContent='લિસ્ટિંગ વાંચી શકાયું નથી.'});
+ db.collection('bookings').onSnapshot(q=>{bk=q.docs.map(d=>({...d.data(),id:d.id}));admin(bk,vdocs)},()=>{$('#breq').innerHTML='<p class="note">બુકિંગ ફક્ત એડમિન જોઈ શકે.</p>'});
+ db.collection('vendors').onSnapshot(q=>{vdocs=q.docs.map(d=>({...d.data(),id:d.id}));admin(bk,vdocs)},()=>{$('#vreq').innerHTML='<p class="note">નોંધણી ફક્ત એડમિન જોઈ શકે.</p>'});
+}
+
+const P=[
+ {r:'north',n:'દાંતીવાડા ડેમ',k:'આશરે 35 કિમી',d:'બનાસ નદી પરનો ડેમ, સાંજનો નજારો અને પિકનિક.',i:'dam'},
+ {r:'north',n:'બાલારામ પેલેસ અને અભયારણ્ય',k:'આશરે 45 કિમી',d:'પાલનપુર નવાબનો મહેલ, જંગલ અને નદી કિનારો.',i:'palace'},
+ {r:'north',n:'જેસોર રીંછ અભયારણ્ય',k:'આશરે 60 કિમી',d:'સ્લોથ રીંછ માટે જાણીતું ડુંગરાળ જંગલ.',i:'tree'},
+ {r:'north',n:'અંબાજી અને ગબ્બર',k:'આશરે 85 કિમી',d:'51 શક્તિપીઠમાંનું એક, ગબ્બર પર્વત અને રોપવે.',i:'temple'},
+ {r:'north',n:'કુંભારિયા જૈન દેરાસર',k:'આશરે 85 કિમી',d:'અંબાજી પાસે આરસનાં કોતરણીવાળાં પ્રાચીન દેરાં.',i:'temple'},
+ {r:'north',n:'નડાબેટ સીમા દર્શન',k:'આશરે 110 કિમી',d:'ભારત પાકિસ્તાન સરહદ, BSF પરેડ અને રણ. (હવે વાવ થરાદ જિલ્લામાં)',i:'flag'},
+ {r:'north',n:'નડેશ્વરી માતા મંદિર',k:'આશરે 110 કિમી',d:'સરહદ પાસે BSF જવાનોની આસ્થાનું મંદિર.',i:'temple'},
+ {r:'north',n:'રાણી કી વાવ, પાટણ',k:'આશરે 75 કિમી',d:'યુનેસ્કો વર્લ્ડ હેરિટેજ પગથિયાંવાળી વાવ.',i:'palace'},
+ {r:'north',n:'મોઢેરા સૂર્ય મંદિર',k:'આશરે 100 કિમી',d:'સોલંકી કાળનું સૂર્ય મંદિર અને સૂર્યકુંડ.',i:'temple'},
+ {r:'north',n:'ધરોઈ ડેમ',k:'આશરે 150 કિમી',d:'સાબરમતી પરનો ડેમ, હવે મોટું ઈકો ટુરિઝમ સ્થળ.',i:'dam'},
+ {r:'north',n:'વડનગર',k:'આશરે 120 કિમી',d:'કીર્તિ તોરણ, શર્મિષ્ઠા તળાવ અને પ્રાચીન નગર.',i:'palace'},
+ {r:'north',n:'પોળો ફોરેસ્ટ',k:'આશરે 170 કિમી',d:'વિજયનગરનું જંગલ, પ્રાચીન મંદિરો અને ચોમાસું.',i:'tree'},
+ {r:'north',n:'માઉન્ટ આબુ (રાજસ્થાન)',k:'આશરે 90 કિમી',d:'નજીકનું હિલ સ્ટેશન, નક્કી તળાવ અને દેલવાડા.',i:'tree'},
+ {r:'all',n:'સાસણ ગીર',k:'આશરે 480 કિમી',d:'એશિયાઈ સિંહોનું એકમાત્ર જંગલ ઘર.',i:'tree'},
+ {r:'all',n:'કચ્છનું સફેદ રણ',k:'આશરે 300 કિમી',d:'ધોરડો રણોત્સવ અને પૂનમની રાત.',i:'flag'},
+ {r:'all',n:'સ્ટેચ્યુ ઓફ યુનિટી',k:'આશરે 330 કિમી',d:'વિશ્વની સૌથી ઊંચી પ્રતિમા અને જંગલ સફારી.',i:'flag'},
+ {r:'all',n:'વેળાવદર કાળિયાર નેશનલ પાર્ક',k:'આશરે 300 કિમી',d:'ઘાસના મેદાનમાં કાળિયારનાં ટોળાં.',i:'tree'},
+ {r:'all',n:'ઘુડખર અભયારણ્ય, નાના રણ',k:'આશરે 180 કિમી',d:'ભારતીય જંગલી ગધેડા (ઘુડખર)નું ઘર.',i:'flag'}
+];
+const ic={dam:'<rect width="56" height="56" rx="14" fill="#6b1426"/><path d="M8 34 h40 v14 h-40z" fill="#4fa3c7"/><path d="M12 18 h32 l-4 16 h-24z" fill="#f1d9a6"/>',
+ palace:'<rect width="56" height="56" rx="14" fill="#6b1426"/><path d="M12 46 v-18 h32 v18z" fill="#f1d9a6"/><path d="M20 28 q8 -16 16 0z" fill="#f5a623"/><rect x="25" y="36" width="6" height="10" fill="#6b1426"/>',
+ tree:'<rect width="56" height="56" rx="14" fill="#5a6b1e"/><circle cx="28" cy="24" r="12" fill="#a9c45a"/><rect x="26" y="32" width="4" height="14" fill="#f1d9a6"/>',
+ temple:'<rect width="56" height="56" rx="14" fill="#6b1426"/><path d="M28 10 l10 20 h-20z" fill="#f5a623"/><rect x="16" y="30" width="24" height="16" fill="#f1d9a6"/><path d="M28 6 v6" stroke="#f5a623" stroke-width="2"/>',
+ flag:'<rect width="56" height="56" rx="14" fill="#c47a42"/><path d="M16 46 v-34" stroke="#2a1015" stroke-width="3"/><path d="M18 12 h22 v6 h-22z" fill="#f59a23"/><path d="M18 18 h22 v6 h-22z" fill="#fff"/><path d="M18 24 h22 v6 h-22z" fill="#2e8b3a"/>'};
+let reg='north';
+function places(){
+ $('#pgrid').innerHTML=P.filter(x=>reg==='all'||x.r==='north').map(x=>`<div class="place"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[x.i]}</svg><div><h3>${x.n}</h3><div class="km">${x.k}</div><p>${x.d}</p></div></div>`).join('');
+ document.querySelectorAll('#pf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===reg));
+}
+$('#pf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){reg=b.dataset.r;places()}});
+const t=new Date(),f=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+$('#qin').value=f(t);const t2=new Date(t);t2.setDate(t.getDate()+1);$('#qout').value=f(t2);
+draw();places();admin([],[]);connect();
+}
+</script>
+</body>
+</html>
